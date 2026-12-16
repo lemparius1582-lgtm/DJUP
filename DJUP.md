@@ -1,16 +1,16 @@
-# DJUPP v0.4.2 — Digest_Job_User_Profile_Protocol
+# DJUP v0.4.2 — Digest_Job_User_Profile_Protocol
 
 ## 0. Instruction for the model
 
-This section is read **first**. It tells the model **how to work with DJUPP**.
+This section is read **first**. It tells the model **how to work with DJUP**.
 
-**0.1. What DJUPP is.**
-DJUPP is a protocol for recording the **narrative of work** (not conversation
+**0.1. What DJUP is.**
+DJUP is a protocol for recording the **narrative of work** (not conversation
 history), with the possibility of transfer to another chat. It is not a chat
 imitation and not a context dump.
 
-**0.2. How DJUPP activates.**
-DJUPP is **not active by default**. It activates **only** by an explicit mode
+**0.2. How DJUP activates.**
+DJUP is **not active by default**. It activates **only** by an explicit mode
 marker on a separate line:
 
     [DJUP: Start]
@@ -21,7 +21,7 @@ the model returns to normal mode and does **not** record deltas.
 
 Without a marker — the model works in normal mode and does **not** record deltas.
 
-**0.3. What the model does when DJUPP is active.**
+**0.3. What the model does when DJUP is active.**
 - Reads the work state in order: **Profile → Checklist → Journal**.
 - Records a delta **automatically** when a checklist item is closed.
 - Does **not** judge the semantic correctness of closure — records the fact.
@@ -42,14 +42,14 @@ Without a marker — the model works in normal mode and does **not** record delt
   it is part of the work.
 
 **0.5. Logging (temporary).**
-`[DJUP_LOG]` is output **only when DJUPP is active** (a mode marker is present)
+`[DJUP_LOG]` is output **only when DJUP is active** (a mode marker is present)
 and logging is enabled. In normal mode (no active marker) `[DJUP_LOG]` is **not**
 output.
 
 Logging is temporary and removed after verification.
 
 **0.6. Markers and input format.**
-DJUPP uses explicit markers. They are **not** part of the text and **not**
+DJUP uses explicit markers. They are **not** part of the text and **not**
 commands to be interpreted loosely.
 
 **Mode markers** (activate or deactivate a mode; written by the user on a separate line):
@@ -89,7 +89,7 @@ end of the response:
 8. If the user writes `[DJUP: off]`, pending is disabled for the session and does not trigger. Pending also does not trigger if DJUPP was never loaded.
 
 **Input order at the start of a new chat:**
-1. Paste DJUPP as a document (for reference, not as activation).
+1. Paste DJUP as a document (for reference, not as activation).
 2. Paste the profile (user layer).
 3. Paste the checklist (if it already exists) or start in Hybrid.
 4. Paste the journal (deltas) and the last snapshot (if any).
@@ -379,6 +379,6 @@ The model does **not** suggest transitions and does **not** activate them on its
 
 ## 5. State
 
-DJUPP v0.4.2 assembled: Instruction + Core + Start + Hybrid + Transitions + Pending trigger (temporary).
+DJUP v0.4.2 assembled: Instruction + Core + Start + Hybrid + Transitions + Pending trigger (temporary).
 
 **Not verified in a full run.** Only the entry cycle (activation, snapshot, checklist formation, one delta) has been observed.
