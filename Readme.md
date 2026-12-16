@@ -135,8 +135,7 @@ Before using in critical projects, verify data safety manually.
 
 If this protocol saved you time and helped in your work, you can support the author:
 
-
-**![QR Code](assets/имя_файла_qr.png)**
+<img src="assets/имя_файла_qr.png" width="200">
 
 - **GitHub Star** — the author will appreciate it
 
@@ -144,9 +143,10 @@ If this protocol saved you time and helped in your work, you can support the aut
 
 ## Author
 
-*<img src="assets/имя_файла_фото.jpg" width="200">*
+<img src="assets/имя_файла_фото.jpg" width="200">
 
 Made by a doctor for those who work with AI.
+
 
 ---
 
