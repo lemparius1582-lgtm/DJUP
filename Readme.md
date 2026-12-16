@@ -1,4 +1,4 @@
-# DJUPP — Digest_Job_User_Profile_Protocol
+<img width="244" height="100" alt="image" src="https://github.com/user-attachments/assets/88186d05-2472-4608-9f24-88dba2410309" /># DJUPP — Digest_Job_User_Profile_Protocol
 
 **A protocol for recording the narrative of work and transferring it between chats.**
 
@@ -26,7 +26,7 @@ The idea appeared during a vacation, when on November 15, 2026, DeepSeek was for
 
 ## Quick Start (5 minutes)
 
-**Step 0.** Read the short instruction — it is in `DJUPP_QuickStart.md`.
+**Step 0.** Read the short instruction — it is in [DJUPP_QuickStart.md](DJUPP_QuickStart.md)
 
 1. Open a new chat.
 2. Copy the text of `DJUPP.md` into the chat as a single message and add the phrase: "Here is the DJUPP protocol for reference. Do not activate it until I give the marker." The model will read it, but the mode will not turn on.
