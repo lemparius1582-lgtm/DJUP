@@ -29,7 +29,7 @@ The idea appeared during a vacation, when on November 15, 2026, DeepSeek was for
 **Step 0.** Read the short instruction — it is in [DJUPP_QuickStart.md](DJUPP_QuickStart.md)
 
 1. Open a new chat.
-2. Copy the text of `DJUPP.md` into the chat as a single message and add the phrase: "Here is the DJUPP protocol for reference. Do not activate it until I give the marker." The model will read it, but the mode will not turn on.
+2. Copy the text of [DJUPP.md](DJUPP.md) into the chat as a single message and add the phrase: "Here is the DJUPP protocol for reference. Do not activate it until I give the marker." The model will read it, but the mode will not turn on.
 3. Paste your profile (if you have one). If not — the model will form it itself. Examples:
    - Psychiatrist. I work with VBA parsers. Programs for automating routine tasks.
    - Writing a book about human–AI interaction.
