@@ -1,4 +1,4 @@
-<img width="244" height="100" alt="image" src="https://github.com/user-attachments/assets/88186d05-2472-4608-9f24-88dba2410309" /># DJUPP — Digest_Job_User_Profile_Protocol
+# DJUPP — Digest_Job_User_Profile_Protocol
 
 **A protocol for recording the narrative of work and transferring it between chats.**
 
@@ -136,6 +136,11 @@ Before using in critical projects, verify data safety manually.
 If this protocol saved you time and helped in your work, you can support the author:
 
 <img src="assets/qr.png" width="200">
+
+**Support the project (SBP):**  
+[pay.cloudtips.ru/p/61064256](https://cloudtips.ru)
+
+*Point your phone camera at the QR code or click the link.*
 
 - **GitHub Star** — the author will appreciate it
 
