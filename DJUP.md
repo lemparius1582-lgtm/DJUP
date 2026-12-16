@@ -1,4 +1,4 @@
-# DJUP v0.4.2 — Digest_Job_User_Profile_Protocol
+# DJUP v0.4.2 — Digest_Job_User_Profile
 
 ## 0. Instruction for the model
 
