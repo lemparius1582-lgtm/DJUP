@@ -1,12 +1,12 @@
-# DJUPP — Quick Start
+# DJUP — Quick Start
 
-## What DJUPP is
+## What DJUP is
 
-DJUPP is a protocol for recording the **narrative of work** (what was done,
+DJUP is a protocol for recording the **narrative of work** (what was done,
 what was found, what was discarded, what remains), with the possibility of
 transfer to another chat. Transfer is a consequence, not the goal.
 
-DJUPP is **not** active by default. It activates **only** by a mode marker
+DJUP is **not** active by default. It activates **only** by a mode marker
 on a separate line: `[DJUP: Start]` or `[DJUP: Hybrid]`.
 Without a marker — normal mode, no deltas.
 To turn off — write `[DJUP: off]` on a separate line.
@@ -16,9 +16,9 @@ To turn off — write `[DJUP: off]` on a separate line.
 **Step 1. Open a new chat.**
 Paste nothing. Just open.
 
-**Step 2. Paste DJUPP as a document.**
-Copy the text of `DJUPP.md` into the chat as a single message and add the phrase:
-"Here is the DJUPP protocol for reference. Do not activate it until I give the marker."
+**Step 2. Paste DJUP as a document.**
+Copy the text of `DJUP.md` into the chat as a single message and add the phrase:
+"Here is the DJUP protocol for reference. Do not activate it until I give the marker."
 The model will read it, but the mode will not turn on.
 
 **Step 3. Paste the profile.**
@@ -57,7 +57,7 @@ not suggest transitions and does not activate them on its own.
 
 ## What is important to remember
 
-- DJUPP is **not** activated without a marker.
+- DJUP is **not** activated without a marker.
 - The marker is on a **separate** line, **not** inside a quote.
 - `[DJUP_LOG]` is output by the **model**, not by you.
 - "Too much" is not recorded as a delta until you explicitly confirm it is
@@ -69,5 +69,5 @@ not suggest transitions and does not activate them on its own.
 
 ## Where things are
 
-- **DJUPP.md** — the full protocol (pasted into the chat as a document).
+- **DJUP.md** — the full protocol (pasted into the chat as a document).
 - **Quick Start** (this file) — for you, not for the chat.
