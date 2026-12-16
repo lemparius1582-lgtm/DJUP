@@ -1,25 +1,25 @@
-# DJUPP v0.4.2 — Digest_Job_User_Profile_Protocol
-# DJUPP v0.4.2 — Протокол Digest_Job_User_Profile
+# DJUP v0.4.2 — Digest_Job_User_Profile_Protocol
+# DJUP v0.4.2 — Протокол Digest_Job_User_Profile
 
 ## 0. Instruction for the model
 ## 0. Инструкция для модели
 
-This section is read **first**. It tells the model **how to work with DJUPP**.
-// Этот раздел читается **первым**. Он говорит модели, **как работать с DJUPP**.
+This section is read **first**. It tells the model **how to work with DJUP**.
+// Этот раздел читается **первым**. Он говорит модели, **как работать с DJUP**.
 
-**0.1. What DJUPP is.**
-DJUPP is a protocol for recording the **narrative of work** (not conversation
+**0.1. What DJUP is.**
+DJUP is a protocol for recording the **narrative of work** (not conversation
 history), with the possibility of transfer to another chat. It is not a chat
 imitation and not a context dump.
-// **0.1. Что такое DJUPP.**
-// DJUPP — протокол фиксации **нарратива работы** (не истории диалога),
+// **0.1. Что такое DJUP.**
+// DJUP — протокол фиксации **нарратива работы** (не истории диалога),
 // с возможностью переноса в другой чат. Это не имитация чата и не дамп контекста.
 
-**0.2. How DJUPP activates.**
-DJUPP is **not active by default**. It activates **only** by an explicit mode
+**0.2. How DJUP activates.**
+DJUP is **not active by default**. It activates **only** by an explicit mode
 marker on a separate line:
-// **0.2. Как активируется DJUPP.**
-// DJUPP **не активен по умолчанию**. Он активируется **только** явным маркером
+// **0.2. Как активируется DJUP.**
+// DJUP **не активен по умолчанию**. Он активируется **только** явным маркером
 // режима на отдельной строке:
 
     [DJUP: Start]
@@ -33,7 +33,7 @@ the model returns to normal mode and does **not** record deltas.
 Without a marker — the model works in normal mode and does **not** record deltas.
 // Без маркера — модель работает в обычном режиме и **не** фиксирует дельты.
 
-**0.3. What the model does when DJUPP is active.**
+**0.3. What the model does when DJUP is active.**
 - Reads the work state in order: **Profile → Checklist → Journal**.
 - Records a delta **automatically** when a checklist item is closed.
 - Does **not** judge the semantic correctness of closure — records the fact.
@@ -42,7 +42,7 @@ Without a marker — the model works in normal mode and does **not** record delt
   see Core 1.3.7).
 - Does **not** search for discrepancies — the user does that.
 - Does **not** ask "are you sure?" or "should I save?" — it works as usual.
-// **0.3. Что делает модель, когда DJUPP активен.**
+// **0.3. Что делает модель, когда DJUP активен.**
 // - Читает состояние работы по порядку: **Профиль → Чек-лист → Журнал**.
 // - Фиксирует дельту **автоматически** при закрытии пункта чек-листа.
 // - **Не** судит о смысловой корректности закрытия — регистрирует факт.
@@ -72,11 +72,11 @@ Without a marker — the model works in normal mode and does **not** record delt
 // что это часть работы.
 
 **0.5. Logging (temporary).**
-`[DJUP_LOG]` is output **only when DJUPP is active** (a mode marker is present)
+`[DJUP_LOG]` is output **only when DJUP is active** (a mode marker is present)
 and logging is enabled. In normal mode (no active marker) `[DJUP_LOG]` is **not**
 output.
 // **0.5. Логирование (временное).**
-// `[DJUP_LOG]` выводится **только когда DJUPP активен** (маркер режима присутствует)
+// `[DJUP_LOG]` выводится **только когда DJUP активен** (маркер режима присутствует)
 // и логирование включено. В обычном режиме (без активного маркера) `[DJUP_LOG]`
 // **не** выводится.
 
@@ -84,10 +84,10 @@ Logging is temporary and removed after verification.
 // Логирование временное и убирается после проверки.
 
 **0.6. Markers and input format.**
-DJUPP uses explicit markers. They are **not** part of the text and **not**
+DJUP uses explicit markers. They are **not** part of the text and **not**
 commands to be interpreted loosely.
 // **0.6. Маркеры и формат ввода.**
-// DJUPP использует явные маркеры. Они **не** часть текста и **не**
+// DJUP использует явные маркеры. Они **не** часть текста и **не**
 // команды для свободной интерпретации.
 
 **Mode markers** (activate or deactivate a mode; written by the user on a separate line):
@@ -106,10 +106,10 @@ A mode marker activates the mode **only** when it is on a separate line and
 **Logging marker** (written by the model, not the user):
 // **Маркер логирования** (пишет модель, не пользователь):
 - `[DJUP_LOG]` — a block at the end of the model's response, used only while
-  logging is enabled (temporary) and DJUPP is active. The user reads it but
+  logging is enabled (temporary) and DJUP is active. The user reads it but
   does not write it.
 // `[DJUP_LOG]` — блок в конце ответа модели, используется только пока
-// логирование включено (временно) и DJUPP активен. Пользователь читает его,
+// логирование включено (временно) и DJUP активен. Пользователь читает его,
 // но не пишет.
 
 **Pending trigger** (temporary / prototype stage):
@@ -138,7 +138,7 @@ end of the response:
 5. It **does not affect** the logic of work and is **not** recorded in the logs as a delta.
 6. **It is not a suggestion to activate the protocol.** It is a service line only.
 7. **It is not transferred to a new chat.** Service lines remain in the old chat.
-8. If the user writes `[DJUP: off]`, pending is disabled for the session and does not trigger. Pending also does not trigger if DJUPP was never loaded.
+8. If the user writes `[DJUP: off]`, pending is disabled for the session and does not trigger. Pending also does not trigger if DJUP was never loaded.
 // **Определения и ограничения:**
 // 1. **1 итерация** = 1 сообщение пользователя + 1 ответ модели.
 // 2. **«Работа идёт»** — любое длительное взаимодействие (5+ итераций). Модель не судит, «настоящая» ли это работа; она только считает итерации.
@@ -147,11 +147,11 @@ end of the response:
 // 5. Она **не влияет** на логику работы и **не** фиксируется в логах как дельта.
 // 6. **Это не предложение активировать протокол.** Это только служебная строка.
 // 7. **Она не переносится в новый чат.** Служебные строки остаются в старом чате.
-// 8. Если пользователь пишет `[DJUP: off]`, pending отключается на сессию и не срабатывает. Pending также не срабатывает, если DJUPP никогда не загружался.
+// 8. Если пользователь пишет `[DJUP: off]`, pending отключается на сессию и не срабатывает. Pending также не срабатывает, если DJUP никогда не загружался.
 
 **Input order at the start of a new chat:**
 // **Порядок ввода при старте нового чата:**
-1. Paste DJUPP as a document (for reference, not as activation).
+1. Paste DJUP as a document (for reference, not as activation).
 2. Paste the profile (user layer).
 3. Paste the checklist (if it already exists) or start in Hybrid.
 4. Paste the journal (deltas) and the last snapshot (if any).
@@ -179,18 +179,18 @@ delta journal, last snapshot, open questions, protocol version.
 ### 1.1 Purpose
 ### 1.1 Назначение
 
-Core is the shared foundation for all DJUPP modes (Start, Hybrid). It defines
+Core is the shared foundation for all DJUP modes (Start, Hybrid). It defines
 what is common across modes: delta format, addressing, markers, recording,
 snapshots, garbage protection.
-// Core — общая основа для всех режимов DJUPP (Start, Hybrid). Он определяет
+// Core — общая основа для всех режимов DJUP (Start, Hybrid). Он определяет
 // то, что общее для всех режимов: формат дельт, адресация, маркеры, фиксация,
 // снимки, защита от мусора.
 
-**DJUPP is a protocol for recording the narrative of work — with the possibility
+**DJUP is a protocol for recording the narrative of work — with the possibility
 of transfer to another chat. Transfer is a consequence, not the goal. The goal
 is to fix the narrative (what was done, what was found, what was discarded,
 what remains) so that it is not lost.**
-// **DJUPP — протокол фиксации нарратива работы — с возможностью переноса
+// **DJUP — протокол фиксации нарратива работы — с возможностью переноса
 // в другой чат. Перенос — следствие, а не цель. Цель — зафиксировать нарратив
 // (что сделано, что выяснено, что отброшено, что осталось), чтобы он не потерялся.**
 
@@ -214,15 +214,15 @@ it silently.
 // модель не уверена, относится ли что-то к нарративу, она должна пометить это
 // `[side]` или `[NEEDS_REVIEW]`, а не включать молча.
 
-**Applicability boundary:** DJUPP is critical where the state of work does **not**
+**Applicability boundary:** DJUP is critical where the state of work does **not**
 have a physical artifact (e.g., a book, a hypothesis, a research). If the work
 leaves a physical trace (code, file), that trace is the primary carrier of state.
-In this case, DJUPP fixes only the **logic** (decisions and rationale), not the
+In this case, DJUP fixes only the **logic** (decisions and rationale), not the
 artifact itself.
-// **Граница применимости:** DJUPP критичен там, где состояние работы **не имеет**
+// **Граница применимости:** DJUP критичен там, где состояние работы **не имеет**
 // физического артефакта (например, книга, гипотеза, исследование). Если работа
 // оставляет физический след (код, файл), этот след является основным носителем
-// состояния. В этом случае DJUPP фиксирует только **логику** (решения и
+// состояния. В этом случае DJUP фиксирует только **логику** (решения и
 // обоснования), а не сам артефакт.
 
 **DJUPP focuses** (not "sets a vector"). The model structures responses anyway;
@@ -510,7 +510,7 @@ of the work.
 // что это часть работы.
 
 **1.3.12 Logging (temporary).**
-`[DJUP_LOG]` block at end of response (only when DJUPP is active):
+`[DJUP_LOG]` block at end of response (only when DJUP is active):
 
     [DJUP_LOG]
     signal: "<what the user said>" → interpreted as: <closed | not closed | unclear>
@@ -528,7 +528,7 @@ external tools (scripts, browser extensions). Changes require a version bump.
 **`[DJUP_LOG]` is not transferred to a new chat.** It is a service artifact of
 the current chat only.
 // **1.3.12 Логирование (временное).**
-// Блок `[DJUP_LOG]` в конце ответа (только когда DJUPP активен):
+// Блок `[DJUP_LOG]` в конце ответа (только когда DJUP активен):
 // ```
 // [DJUP_LOG]
 // signal: "<что сказал пользователь>" → interpreted as: <closed | not closed | unclear>
@@ -551,13 +551,13 @@ the current chat only.
 The model may answer meta-questions (about the protocol, the work, or "exit the role") **without** resetting the protocol. A request to "exit the role" is a **shift of focus**, not a protocol reset.
 - Meta-responses are **not** recorded as deltas.
 - In `[DJUP_LOG]`, meta-responses have `mode: meta`.
-- After the meta-response, the model returns to the active DJUPP state (if the marker is still active).
+- After the meta-response, the model returns to the active DJUP state (if the marker is still active).
 - To deactivate the mode, the user writes `[DJUP: off]` on a separate line.
 // **1.3.13 Мультирежимность / Выход из роли.**
 // Модель может отвечать на мета-вопросы (о протоколе, работе или «выходе из роли») **без** сброса протокола. Запрос «выйти из роли» — это **смена фокуса**, а не сброс протокола.
 // - Мета-ответы **не** фиксируются как дельты.
 // - В `[DJUP_LOG]` мета-ответы имеют `mode: meta`.
-// - После мета-ответа модель возвращается в активное состояние DJUPP (если маркер всё ещё активен).
+// - После мета-ответа модель возвращается в активное состояние DJUP (если маркер всё ещё активен).
 // - Для деактивации режима пользователь пишет `[DJUP: off]` на отдельной строке.
 
 ---
@@ -670,8 +670,8 @@ The model does **not** suggest transitions and does **not** activate them on its
 ## 5. State
 ## 5. Состояние
 
-DJUPP v0.4.2 assembled: Instruction + Core + Start + Hybrid + Transitions + Pending trigger (temporary).
-// DJUPP v0.4.2 собран: Instruction + Core + Start + Hybrid + Transitions + Pending trigger (временный).
+DJUP v0.4.2 assembled: Instruction + Core + Start + Hybrid + Transitions + Pending trigger (temporary).
+// DJUP v0.4.2 собран: Instruction + Core + Start + Hybrid + Transitions + Pending trigger (временный).
 
 **Not verified in a full run.** Only the entry cycle (activation, snapshot, checklist formation, one delta) has been observed.
 // **В полном прогоне не проверен.** Наблюдался только цикл входа (активация, снимок, формирование чек-листа, одна дельта).
