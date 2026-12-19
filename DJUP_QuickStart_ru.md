@@ -1,4 +1,3 @@
-# DJUP — Quick Start
 # DJUP — Быстрый старт
 
 ## Что такое DJUP
