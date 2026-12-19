@@ -238,7 +238,9 @@ MIT. Use, fork, improve. Credit the author in source files.
 
 ## Keywords
 
-`llm`, `context-management`, `chatgpt`, `deepseek`, `handoff`, `prompt-engineering`, `ai-workflow`, `protocol`, `markdown`, `memory`, `context transfer`, `chat preservation`
+## Keywords
+
+`llm`, `context-management`, `chatgpt`, `deepseek`, `handoff`, `prompt-engineering`, `ai-workflow`, `protocol`, `markdown`, `memory`, `context-transfer`, `chat-preservation`, `ai-agents`, `llm-memory`, `session-management`, `state-management`, `workflow-automation`
 
 ---
 
