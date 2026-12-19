@@ -180,6 +180,7 @@ The formal contract (BNF, JSON schemas, state machine) is the subject of v1.0. N
 - [TECH_BRIEF.md](./TECH_BRIEF.md) — technical brief for engineers
 - [AUDIT_NOTES.md](./AUDIT_NOTES.md) — engineering audit notes
 - [WHAT_IS_DJUP.md](./WHAT_IS_DJUP.md) — "human" text about the protocol
+- [LIVE_DJUP.md](./LIVE_DJUP.md) — a live example of the protocol in action
 
 ---
 
