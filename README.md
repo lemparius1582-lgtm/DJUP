@@ -246,5 +246,3 @@ MIT. Use, fork, improve. Credit the author in source files.
 ---
 
 _If you ever see `DJUPP` instead of `DJUP` — it's a typo._
-
-<!-- Optional: _English versions were translated with the help of DeepSeek. If you notice an inaccuracy — let us know._ -->
