@@ -161,8 +161,8 @@ _**DJUP** — мощный инструмент, но он требует дис
 
 Формальный контракт (BNF, JSON-схемы, state machine) — предмет v1.0. Сейчас — экспериментальная спецификация с открытыми точками для контрибуции.
 
-- Полный технический брифинг: [TECH_BRIEF.md](./TECH_BRIEF.md)
-- Инженерные заметки аудита: [AUDIT_NOTES.md](./AUDIT_NOTES.md)
+- Полный технический брифинг: [TECH_BRIEF_ru.md](./TECH_BRIEF_ru.md)
+- Инженерные заметки аудита: [AUDIT_NOTES_ru.md](./AUDIT_NOTES_ru.md)
 
 `[DJUP_LOG]` — стабильный контракт для внешних инструментов. Изменения требуют version bump.
 
@@ -172,14 +172,12 @@ _**DJUP** — мощный инструмент, но он требует дис
 
 ## Документы
 
-- [DJUP.md](./DJUP.md) — спецификация протокола (английский)
-- [DJUP_ru.md](./DJUP_ru.md) — спецификация протокола (русский)
-- [DJUP_QuickStart.md](./DJUP_QuickStart.md) — быстрый старт (английский)
-- [DJUP_QuickStart_ru.md](./DJUP_QuickStart_ru.md) — быстрый старт (русский)
-- [TECH_BRIEF.md](./TECH_BRIEF.md) — технический брифинг для инженеров
-- [AUDIT_NOTES.md](./AUDIT_NOTES.md) — инженерные заметки аудита
-- [WHAT_IS_DJUP.md](./WHAT_IS_DJUP.md) — что это за протокол простыми словами 
-- [LIVE_DJUP.md](./LIVE_DJUP.md) — живой пример работы протокола
+- [DJUP.md](./DJUP.md) / [DJUP_ru.md](./DJUP_ru.md) — спецификация протокола (английский / русский)
+- [DJUP_QuickStart.md](./DJUP_QuickStart.md) / [DJUP_QuickStart_ru.md](./DJUP_QuickStart_ru.md) — быстрый старт (английский / русский)
+- [TECH_BRIEF.md](./TECH_BRIEF.md) / [TECH_BRIEF_ru.md](./TECH_BRIEF_ru.md) — технический брифинг для инженеров (английский / русский)
+- [AUDIT_NOTES.md](./AUDIT_NOTES.md) / [AUDIT_NOTES_ru.md](./AUDIT_NOTES_ru.md)— инженерные заметки аудита (английский / русский)
+- [WHAT_IS_DJUP.md](./WHAT_IS_DJUP.md) / [WHAT_IS_DJUP_ru.md](./WHAT_IS_DJUP_ru.md)— что это за протокол простыми словами (английский / русский)
+- [LIVE_DJUP.md](./LIVE_DJUP.md) / [LIVE_DJUP_ru.md](./LIVE_DJUP_ru.md)— живой пример работы протокола (английский / русский)
 
 ---
 
