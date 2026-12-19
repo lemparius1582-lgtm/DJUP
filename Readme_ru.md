@@ -178,7 +178,8 @@ _**DJUP** — мощный инструмент, но он требует дис
 - [DJUP_QuickStart_ru.md](./DJUP_QuickStart_ru.md) — быстрый старт (русский)
 - [TECH_BRIEF.md](./TECH_BRIEF.md) — технический брифинг для инженеров
 - [AUDIT_NOTES.md](./AUDIT_NOTES.md) — инженерные заметки аудита
-- [WHAT_IS_DJUP.md](./WHAT_IS_DJUP.md) — «человеческий» текст о протоколе
+- [WHAT_IS_DJUP.md](./WHAT_IS_DJUP.md) — что это за протокол простыми словами 
+- [LIVE_DJUP.md](./LIVE_DJUP.md) — живой пример работы протокола
 
 ---
 
