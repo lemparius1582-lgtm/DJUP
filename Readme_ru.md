@@ -197,20 +197,45 @@ DJUP v0.4.2 — экспериментальная спецификация. П�
 
 ---
 
+<img src="assets/qr.png" width="200">
+
+**Support the project (SBP):**  
+[pay.cloudtips.ru/p/61064256](https://cloudtips.ru)
+
+*Point your phone camera at the QR code or click the link.*
+
+- **GitHub Star** — the author will appreciate it
+
+---
+
+## Author
+
+<img src="assets/author.jpg" width="200">
+
+Made by a doctor for those who work with AI.
+
+
+
+
+
 ## Поддержать проект
 
 Если протокол сэкономил вам время и помог в работе, вы можете поддержать автора:
 
 **Поддержать проект (СБП):**
-pay.cloudtips.ru/p/61064256
+[pay.cloudtips.ru/p/61064256](https://cloudtips.ru)
 
 _Наведите камеру телефона на QR-код или перейдите по ссылке._
+
+<img src="assets/qr.png" width="200">
 
 - **GitHub Star** — автор будет благодарен
 
 ---
 
 ## Автор
+
+<img src="assets/author.jpg" width="200">
 
 Сделано врачом для тех, кто работает с ИИ.
 
