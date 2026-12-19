@@ -64,6 +64,7 @@ You write to the model: "We work by **DJUP**". After that, it behaves according 
 By default, DJUP is **off**. The model works as usual.
 
 Activation is a special mark on a separate line:
+
 `[DJUP: Hybrid]`
 
 Or
