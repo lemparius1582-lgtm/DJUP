@@ -1,4 +1,4 @@
-# DJUP — what it is, in plain terms
+# DJUP — what it is?
 
 DJUP is a regulation for keeping a work journal while working with AI. Not "magic", not "smart memory", not "artificial intelligence that remembers everything". It is an agreement: what exactly is recorded, in what form, and when.
 
