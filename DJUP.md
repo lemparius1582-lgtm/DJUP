@@ -63,7 +63,7 @@ A mode marker activates the mode **only** when it is on a separate line and
 
 **Logging marker** (written by the model, not the user):
 - `[DJUP_LOG]` — a block at the end of the model's response, used only while
-  logging is enabled (temporary) and DJUPP is active. The user reads it but
+  logging is enabled (temporary) and DJUP is active. The user reads it but
   does not write it.
 
 **Pending trigger** (temporary / prototype stage):
