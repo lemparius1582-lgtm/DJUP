@@ -225,9 +225,9 @@ artifact itself.
 // состояния. В этом случае DJUP фиксирует только **логику** (решения и
 // обоснования), а не сам артефакт.
 
-**DJUPP focuses** (not "sets a vector"). The model structures responses anyway;
+**DJUP focuses** (not "sets a vector"). The model structures responses anyway;
 the protocol narrows the focus on what is a record of state versus just text.
-// **DJUPP фокусирует** (а не «задаёт вектор»). Модель в любом случае структурирует
+// **DJUP фокусирует** (а не «задаёт вектор»). Модель в любом случае структурирует
 // ответы; протокол сужает фокус на том, что является записью состояния, а что —
 // просто текст.
 
