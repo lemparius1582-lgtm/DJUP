@@ -182,7 +182,7 @@ The formal contract (BNF, JSON schemas, state machine) is the subject of v1.0. N
 - [AUDIT_NOTES.md](./AUDIT_NOTES.md) — engineering audit notes
 - [WHAT_IS_DJUP.md](./WHAT_IS_DJUP.md) — "human" text about the protocol
 - [LIVE_DJUP.md](./LIVE_DJUP.md) — a live example of the protocol in action
-
+- [Donat.md](./donat.md) — Support the project
 ---
 
 ## Limitations
@@ -213,13 +213,7 @@ This is not a drawback but an invitation to test. If you encounter a problem —
 ## Support the project
 
 If this protocol saved you time and helped in your work, you can support the author:
-
-**Support the project (SBP):**
-- 💳 **[Send coffee (SBP / card)](https://pay.cloudtips.ru/p/61064256)**
-
-_Point your phone camera at the QR code or click the link._
-
-<img src="assets/qr.png" width="200">
+- [Donat.md](./donat.md)
 
 - ⭐ **Star this repository** — the author will be very pleased!
 
