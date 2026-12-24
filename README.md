@@ -212,7 +212,7 @@ This is not a drawback but an invitation to test. If you encounter a problem —
 
 ## Support the project
 
-If this protocol saved you time and helped in your work, you can support the author:
+If this protocol inspired new ideas, helped you in your work, or you simply found it useful, feel free to support the author:
 - [Donat.md](./donat.md)
 
 - ⭐ **Star this repository** — the author will be very pleased!
