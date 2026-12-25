@@ -50,7 +50,7 @@ The initial cycle has been tested: activation, snapshot, checklist formation, on
 ## Where an engineer should start
 
 1. Read `DJUP.md` (specification) and `AUDIT_NOTES.md` (the holes).
-2. Look at `[DJUP_LOG]` as a contract: it is the most "engineering" part — a stable format suitable for parsing by external tools.
+2. Look at `[DJUP_LOG]` as a contract: it is the most "engineering" part — a format suitable for parsing by external tools.
 3. Entry points for PRs: BNF for markers, JSON schemas, `log_version`, unification of `ORPHAN`, an explicit state machine.
 4. Roadmap: v0.5 (hybrid, more human), DJUP SI (simplified version for non-engineers), extension/script for auto-copying deltas, v1.0 (formal contract: BNF, JSON schemas, state machine).
 
