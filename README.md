@@ -215,9 +215,6 @@ This is not a drawback but an invitation to test. If you encounter a problem —
 
 ## Support the project
 
-If this protocol inspired new ideas, helped you in your work, or you simply found it useful, feel free to support the author:
-- [Donat.md](.assets/donat.md)
-
 - ⭐ **Star this repository** — the author will be very pleased!
 
 ## Author
