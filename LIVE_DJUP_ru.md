@@ -7,7 +7,7 @@
 <details>
 <summary>📸 Нажмите, чтобы посмотреть живой скриншот (активация <code>[DJUP: Hybrid]</code>)</summary>
 
-![Пример активации DJUP: Hybrid](assets/Example.jpg)
+![Пример активации DJUP: Hybrid](assets/Example_ru.jpg)
 
 </details>
 
