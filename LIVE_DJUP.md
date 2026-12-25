@@ -8,7 +8,7 @@
 
 Here is an unedited screenshot of a real session right after activating `[DJUP: Hybrid]`:
 
-![DJUP Hybrid Activation Example](assets/example_en.png)
+![DJUP Hybrid Activation Example](assets/example_en.jpg)
 
 ---
 
