@@ -160,17 +160,16 @@ _**DJUP** is a powerful tool, but it requires discipline. Beware of traps (four 
 
 ## For engineers
 
-<details>
-<summary><b>Technical details, invariants, open points</b></summary>
+**Technical details, invariants, open points**
 
-**DJUP** is an append-only event log of checklist closures + a checkpoint mechanism for transferring work state between LLM sessions, with an explicit activation model via markers and non-judgmental recording semantics.
+**DJUP** is an append-only event log of checklist closures paired with a checkpoint mechanism for transferring work state across LLM sessions, built on explicit marker activation and non-judgmental recording rules.
 
-The formal contract (BNF, JSON schemas, state machine) is the subject of v1.0. Now — an experimental specification with open points for contribution.
+A formal contract (BNF, JSON schemas, state machine) is deferred to v1.0. For now, this is an experimental specification open for community contributions.
 
 - Full technical brief: [TECH_BRIEF.md](./TECH_BRIEF.md)
 - Engineering audit notes: [AUDIT_NOTES.md](./AUDIT_NOTES.md)
 
-`[DJUP_LOG]` is a stable contract for external tools. Changes require a version bump.
+`[DJUP_LOG]` serves as the baseline machine-readable block for future external tooling. Across the `v0.4.x` branch, the format stays experimental and may be refined in the next version, if there is one.
 
 </details>
 
