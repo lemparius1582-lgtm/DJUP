@@ -83,7 +83,8 @@ Without a marker, the model does not keep a journal. This is important: DJUP is 
 
 ---
 
-> **See it in action:** Want to see what a real response looks like after sending `[DJUP: Hybrid]` (with a generated checklist, snapshot, and `[DJUP_LOG]`)? Check out the [live session example and screenshot in LIVE_DJUP.md](LIVE_DJUP.md).
+> **See it in action:** Want to see what a real response looks like after sending `[DJUP: Hybrid]` (with a generated checklist, snapshot, and `[DJUP_LOG]`)?
+> Check out the [live session example and screenshot in LIVE_DJUP.md](LIVE_DJUP.md).
 
 
 ## Quick start
