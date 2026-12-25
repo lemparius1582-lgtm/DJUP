@@ -4,6 +4,14 @@
 
 ---
 
+# Live Example: DJUP in Action
+
+Here is an unedited screenshot of a real session right after activating `[DJUP: Hybrid]`:
+
+![DJUP Hybrid Activation Example](assets/example_en.png)
+
+---
+
 **User:**
 
 > Let's try to activate our hybrid DJUP and form a full narrative of all our work. Confirm readiness!
