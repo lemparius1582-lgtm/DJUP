@@ -3,7 +3,7 @@ Without a marker — normal mode, deltas are not written. The model does not act
 
 **Pending trigger** (temporary, prototype): once every N iterations (default 10) during active work without a marker, the model appends a service line `[DJUP: pending] …`. Not part of the protocol, not a delta, not a suggestion to activate, not transferred to a new chat. Disabled via `[DJUP: off]`.
 
-**Logging** (`[DJUP_LOG]`) — temporary, only when DJUP is active. The format is a **stable contract for external tools** (scripts, browser extensions); a change requires a version bump. Not transferred to a new chat.
+**Logging** (`[DJUP_LOG]`) — temporary, only when DJUP is active. The format is a ** contract for external tools** (scripts, browser extensions); a change requires a version bump. Not transferred to a new chat.
 
 ---
 
