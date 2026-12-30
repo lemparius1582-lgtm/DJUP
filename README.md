@@ -1,7 +1,3 @@
-Файл сформирован корректно: структура логичная, разделы последовательны, маркеры и синтаксис протокола описаны непротиворечиво, ссылки на документы указаны. Опечаток, ломающих смысл, не обнаружено. Ниже — перевод на английский для GitHub README.
-
----
-
 # **DJUP** — a protocol for maintaining a work journal when working with AI
 
 **DJUP** is a regulation/protocol for recording/capturing the **narrative of work** (what was done, what was found out, what was discarded, what remains) with the ability to transfer it to another chat and continue from the same point. It is not a chat imitation and not a context dump. It is a structured record of closures and boundaries.
