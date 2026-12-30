@@ -161,15 +161,13 @@ Engineering audit notes: AUDIT_NOTES_ru.md
 [DJUP_LOG] is the basic machine-readable block for future external tools. In the v0.4.x branch, the format remains experimental and may be refined in the next version, if there is one.
 
 ## Documents
-DJUP.md / DJUP_ru.md — protocol specification (English / Russian)
+DJUP.md — protocol specification (English) 
 
-DJUP_QuickStart.md / DJUP_QuickStart_ru.md — quick start (English / Russian)
+DJUP_QuickStart.md quick start (English)
 
 TECH_BRIEF.md / TECH_BRIEF_ru.md — technical briefing for engineers (English / Russian)
 
 AUDIT_NOTES.md / AUDIT_NOTES_ru.md — engineering audit notes (English / Russian)
-
-WHAT_IS_DJUP.md / WHAT_IS_DJUP_ru.md — what this protocol is in simple words (English / Russian)
 
 LIVE_DJUP.md / LIVE_DJUP_ru.md — live example of the protocol in action (English / Russian)
 
