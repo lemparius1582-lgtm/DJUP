@@ -24,6 +24,7 @@ A grown-up analogy: you keep a case in a folder. A folder has a tendency to run 
 </details>
 ## What DJUP is (briefly)
 <details> <summary><b>What “protocol” means in this case</b></summary>
+  
 The word “protocol” here is not about diplomacy and not about network packets. It is a set of rules: who records what and when. Like an internal instruction or a document workflow regulation.
 
 You write to the model: “We work by DJUP.” After that it behaves according to the described rules: records closed items, makes checkpoints, and does not act on its own initiative. You write “turn off” — it returns to normal mode.
