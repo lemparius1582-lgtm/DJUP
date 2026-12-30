@@ -74,6 +74,7 @@ It is a "suitcase" for transferring work: profile, checklist, journal, snapshot.
 By default DJUP is **off**. The model works as usual.
 
 Enabling is a special marker on a separate line:
+
 `[DJUP: Hybrid]`
 
 Or
