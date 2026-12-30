@@ -70,15 +70,17 @@ Does not transfer the model’s hidden reasoning and does not imitate an “emot
 Does not “feel” fatigue. If a reminder appears “time to rest” — it is your own setting, not AI care.
 
 </details>
+
 ## How to enable it
+
 By default, DJUP is off. The model works as usual.
 
 Enabling is done with a special marker on a separate line:
-[DJUP: Hybrid]
+`[DJUP: Hybrid]`
 
 Or
 
-[DJUP: Start]
+`[DJUP: Start]`
 
 Hybrid — formation mode: the checklist is still being assembled, ideas are being collected.
 
@@ -86,80 +88,81 @@ Start — strict mode: the checklist is ready, execution is underway.
 
 Disabling:
 
-[DJUP: off]
+`[DJUP: off]`
 
 Without the marker, the model does not keep a log. This is important: DJUP is not active “by itself”; it must be explicitly enabled.
 
-See it in action: Want to see what a real model response looks like after sending [DJUP: Hybrid] (with a ready checklist, snapshot, and [DJUP_LOG])? See a live session example with a screenshot in LIVE_DJUP_ru.md.
+See it in action: Want to see what a real model response looks like after sending `[DJUP: Hybrid]` (with a ready checklist, snapshot, and `[DJUP_LOG]`)? See a live session example with a screenshot in LIVE_DJUP_ru.md.
 
 ## Quick start
-<details> <summary><b>How to start in 5 minutes</b></summary>
-Open a new chat.
 
-Send a short phrase as a separate message: “Here is the DJUP protocol for reference. Do not activate it until I give the marker.” Then, as the next message, send the text of DJUP.md. The model will read it, but the mode will not turn on.
+<details>
+<summary><b>How to start in 5 minutes</b></summary>
 
-Paste the profile (if you have one). If not — the model will generate it itself.
-
-Paste the checklist (if you already have one) or start in Hybrid.
-
-Paste the work log and the latest snapshot (if they exist).
-
-On a new line, specify the mode: [DJUP: Start] or [DJUP: Hybrid].
-
-Work. The model will record changes (deltas) as items are closed.
-
-To turn off: write [DJUP: off] on a new line.
+1. Open a new chat.
+2. Send a short phrase as a separate message: “Here is the DJUP protocol for reference. Do not activate it until I give the marker.” Then, as the next message, send the text of DJUP.md. The model will read it, but the mode will not turn on.
+3. Paste the profile (if you have one). If not — the model will generate it itself.
+4. Paste the checklist (if you already have one) or start in Hybrid.
+5. Paste the work log and the latest snapshot (if they exist).
+6. On a new line, specify the mode: `[DJUP: Start]` or `[DJUP: Hybrid]`.
+7. Work. The model will record changes (deltas) as items are closed.
+8. To turn off: write `[DJUP: off]` on a new line.
 
 </details>
+
 ## If something does not work
-The model does not activate the mode. Check that the marker [DJUP: Start] or [DJUP: Hybrid] is on a separate line, not inside a quote and not in a code block.
 
-[DJUP_LOG] is not output. Check that DJUP is active (the marker is present) and logging is enabled.
+The model does not activate the mode. Check that the marker `[DJUP: Start]` or `[DJUP: Hybrid]` is on a separate line, not inside a quote and not in a code block.
 
-Delta is not written. Check that the checklist is formed (hierarchy stage → item → subitem) and that there was an explicit closure signal (“item closed”, [CLOSE: <path>]).
+`[DJUP_LOG]` is not output. Check that DJUP is active (the marker is present) and logging is enabled.
+
+Delta is not written. Check that the checklist is formed (hierarchy stage → item → subitem) and that there was an explicit closure signal (“item closed”, `[CLOSE: <path>]`).
 
 The model responds dryly / softly, although it should not. This is “tone leakage” (see the “Digital hygiene” section). Remind it about the style or use the role-switch marker.
 
 Something else. Write in the comments with a description of the problem.
 
 ## Digital hygiene (MANDATORY READING!)
-<details> <summary><b>About digital hygiene</b></summary>
+
+<details>
+<summary><b>About digital hygiene</b></summary>
+
 Message from the model: “Work is in progress. The protocol is not activated. Perhaps this is a signal that it is time to take a break, Doc: stretch and drink some tea.”
 
 This is a conditional wording that can be calibrated at your discretion. You can insert anything here, the main thing is not to forget after a few days that it was you who told the model to write exactly like this, and not the model that decided so.
 
 Examples:
 
-It would be good to take a break
-
-Don’t forget about dumplings
-
-Don’t forget to activate me
-
-Don’t you think dawn is coming soon
+- It would be good to take a break
+- Don’t forget about dumplings
+- Don’t forget to activate me
+- Don’t you think dawn is coming soon
 
 DJUP does not teach the model to “feel” your fatigue. All reminders are your own setting. You set the rule: “If I work N iterations without a break — remind me to save and drink some tea”. The model does not “see” that you are tired. It follows your rule. This is a digital hygiene tool, not an imitation of human attention.
 
 Please do not confuse a state-preservation protocol with an “empathetic AI”. We are not creating an echo chamber. We are creating a notebook.
 
 </details>
+
 ## Risks and human factor
-<details> <summary><b>About risks — without embellishment</b></summary>
+
+<details>
+<summary><b>About risks — without embellishment</b></summary>
+
 This is an experimental specification, not a formal standard. The author warns directly:
 
-The model may make things up. Log entries must be checked: is this your thought or did the model invent it.
-
-Bureaucratic paralysis. If maintaining the log takes more time than the work itself — turn it off and work.
-
-Atmosphere is lost. The log stores logic, but not the “soul”. Sometimes it is worth writing in your own words what inspired you.
-
-Context leakage. Everything you asked to record will remain in the log. The notebook is your responsibility.
+- The model may make things up. Log entries must be checked: is this your thought or did the model invent it.
+- Bureaucratic paralysis. If maintaining the log takes more time than the work itself — turn it off and work.
+- Atmosphere is lost. The log stores logic, but not the “soul”. Sometimes it is worth writing in your own words what inspired you.
+- Context leakage. Everything you asked to record will remain in the log. The notebook is your responsibility.
 
 DJUP is a map. But the steering wheel is still in your hands.
 DJUP is a complex tool, and it requires discipline. Beware of traps (4 are listed, but there may be more, in particular those the author has already stopped noticing).
 
 </details>
+
 ## For engineers
+
 Technical details, invariants, open points
 
 DJUP is an append-only event log of checklist closures + a checkpoint mechanism for transferring work state between LLM sessions, with an explicit activation model via markers and non-judging recording semantics.
@@ -170,58 +173,59 @@ Full technical briefing: TECH_BRIEF_ru.md
 
 Engineering audit notes: AUDIT_NOTES_ru.md
 
-[DJUP_LOG] is the basic machine-readable block for future external tools. In the v0.4.x branch, the format remains experimental and may be refined in the next version, if there is one.
+`[DJUP_LOG]` is the basic machine-readable block for future external tools. In the v0.4.x branch, the format remains experimental and may be refined in the next version, if there is one.
 
 ## Documents
-DJUP.md — protocol specification (English) 
 
-DJUP_QuickStart.md quick start (English)
-
-TECH_BRIEF.md / TECH_BRIEF_ru.md — technical briefing for engineers (English / Russian)
-
-AUDIT_NOTES.md / AUDIT_NOTES_ru.md — engineering audit notes (English / Russian)
-
-LIVE_DJUP.md / LIVE_DJUP_ru.md — live example of the protocol in action (English / Russian)
+- DJUP.md — protocol specification (English)
+- DJUP_QuickStart.md — quick start (English)
+- TECH_BRIEF.md / TECH_BRIEF_ru.md — technical briefing for engineers (English / Russian)
+- AUDIT_NOTES.md / AUDIT_NOTES_ru.md — engineering audit notes (English / Russian)
+- LIVE_DJUP.md / LIVE_DJUP_ru.md — live example of the protocol in action (English / Russian)
 
 ## Limitations
+
 DJUP v0.4.2 is an experimental specification. Many mechanisms await verification in real work. The full list is in AUDIT_NOTES.md.
 
 This is not a flaw, but an invitation to test. If you found a problem — report it; if you have an improvement — make a PR.
 
 ## Roadmap
-v0.5 — hybrid version (more human, less dry).
 
-DJUPSI — lightweight version for non-engineers (simple language, no markers).
-
-Browser extension / Python script — auto-copying deltas, marker highlighting.
-
-v1.0 — formal contract (BNF, JSON schemas, state machine).
+- v0.5 — hybrid version (more human, less dry).
+- DJUPSI — lightweight version for non-engineers (simple language, no markers).
+- Browser extension / Python script — auto-copying deltas, marker highlighting.
+- v1.0 — formal contract (BNF, JSON schemas, state machine).
 
 ## Discussion and feedback
-Email: alexbobrov_medproect@list.ru
 
-GitHub Discussions — open discussions
-
-GitHub Issues — bugs and suggestions
+- Email: alexbobrov_medproect@list.ru
+- GitHub Discussions — open discussions
+- GitHub Issues — bugs and suggestions
 
 ## Support the project
+
 If the protocol inspired you to new ideas, helped in your work, or simply turned out useful — you can support the author:
 
 ⭐ Star this repository — the author will be very pleased!
 
 ## Author
+
 <img src="assets/author.jpg" width="200">
+
 Made by a doctor for those who work with AI.
 
 ## License
+
 MIT. Use, fork, improve. Credit the author in the source files.
 
 ## In one sentence
+
 DJUP is a protocol for maintaining a structured work log when working with AI: a checklist, records of closed items, and control snapshots. So that at any moment the work can be transferred to another chat or another model and continued without losing the thread.
 
 Not magic. Discipline and a registry. The steering wheel is in your hands.
 
 ## Keywords
+
 llm, context-management, chatgpt, deepseek, handoff, prompt-engineering, ai-workflow, protocol, markdown, memory, context-transfer, chat-preservation, ai-agents, llm-memory, session-management, state-management, workflow-automation
 
 If DJUPP appears somewhere instead of DJUP, it is a typo.
