@@ -16,20 +16,29 @@ DJUP proposes maintaining a structured work log that can then be transferred to 
 
 If you have a huge context and do not hit limits, and you have no problems “communicating with machines” — perhaps you do not need it. The author says this honestly.
 
-<details> <summary><b>Why this was needed at all</b></summary>
+<details>
+<summary><b>Why this was needed at all</b></summary>
+
 A language model has no permanent memory. It does not “remember” you between chats. Within one chat, it sees only what fits into its context — it is like a desktop of limited size. The desk overflows — some papers leave, and the model stops seeing the beginning of the conversation. Plus, services introduce limits and close chats.
 
 A grown-up analogy: you keep a case in a folder. A folder has a tendency to run out. If you do not keep a registry — what was done, what was decided, what was postponed — when moving to a new office you lose the thread. DJUP is that registry.
 
 </details>
+
 ## What DJUP is (briefly)
-<details> <summary><b>What “protocol” means in this case</b></summary>
-  
+
+<details>
+<summary><b>What “protocol” means in this case</b></summary>
+
 The word “protocol” here is not about diplomacy and not about network packets. It is a set of rules: who records what and when. Like an internal instruction or a document workflow regulation.
 
 You write to the model: “We work by DJUP.” After that it behaves according to the described rules: records closed items, makes checkpoints, and does not act on its own initiative. You write “turn off” — it returns to normal mode.
 
-</details><details> <summary><b>What it consists of</b></summary>
+</details>
+
+<details>
+<summary><b>What it consists of</b></summary>
+
 It is a “suitcase” for transferring work: profile, checklist, log, snapshot. So that at any moment the work can be transferred to another chat or another model and continued without losing the thread.
 
 Checklist. Not a “list of ideas”, but a hierarchy: stage → item → subitem. Like a work plan. An external index by which you can see what is closed and what is not.
@@ -47,12 +56,14 @@ I like to philosophize about life and find new ideas inside AI.
 
 Snapshot. A checkpoint: a brief summary of the state at the moment of stopping. Not all entries, but “where we are, what is open, what remains”. Like saving in a game, but for a work process.
 
-</details><details> <summary><b>What DJUP does not do</b></summary>
+</details>
+
+<details>
+<summary><b>What DJUP does not do</b></summary>
+
 Does not copy the whole chat. It is not a backup of the correspondence and not a dump of everything.
 
 Does not decide what is important. It records what you explicitly closed. Judgment is yours.
-
-Does not replace your head. The model is a secretary. The editor-in-chief is you.
 
 Does not transfer the model’s hidden reasoning and does not imitate an “emotional interlocutor”.
 
