@@ -76,6 +76,7 @@ Does not “feel” fatigue. If a reminder appears “time to rest” — it is 
 By default, DJUP is off. The model works as usual.
 
 Enabling is done with a special marker on a separate line:
+
 `[DJUP: Hybrid]`
 
 Or
